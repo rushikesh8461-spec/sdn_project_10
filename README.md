@@ -1,15 +1,19 @@
 # SDN Firewall and Topology Performance Analysis
 
 ## Project Overview
-This project demonstrates Software Defined Networking (SDN) using Mininet and POX controller.
-It includes multiple custom topologies and performance analysis using pingall and iperf commands.
+This project demonstrates Software Defined Networking (SDN) using Mininet and POX controller.  
+It includes multiple custom topologies and performance analysis using pingall and iperf commands.  
 A simple firewall controller is also included for SDN-based traffic control.
+
+---
 
 ## Files Included
 - `topology.py` → Contains 3 custom Mininet topologies
 - `firewall_controller.py` → Simple SDN firewall controller
 - `README.md` → Project documentation
 - `Screenshots/` → Contains output screenshots for all topology tests
+
+---
 
 ## Topologies Implemented
 
@@ -25,9 +29,12 @@ A simple firewall controller is also included for SDN-based traffic control.
 - 2 Switches
 - 4 Hosts
 
-## Testing Performed
+---
 
-### Ping Test
-Connectivity between all hosts was verified using:
+## Setup Steps
+
+### 1. Start POX Controller
+Open terminal and run:
 ```bash
-pingall
+cd ~/pox
+./pox.py forwarding.l2_learning
